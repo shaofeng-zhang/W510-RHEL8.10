@@ -1,0 +1,450 @@
+20260904_022536
+HobValid: 0x0000, MemValid: 0x55AA, reversed0: 0x00000000, reversed1: 0x00000000, SerialLogLength: 0x000070C6
+Loading PEIM at 0x0005F0BE9A0 EntryPoint=0x0005F0BEA80 PlatformPei.efi
+Platform PEIM Loaded
+Loading PEIM at 0x0005F0C33A0 EntryPoint=0x0005F0C3480 FaultTolerantWritePei.efi
+Loading PEIM at 0x0005F0C84C0 EntryPoint=0x0005F0C85A0 PeiVariable.efi
+Loading PEIM at 0x0005F0CE6C0 EntryPoint=0x0005F0CE7A0 PlatformFcePeim.efi
+PlatformFceEntry, GetVariable Status = Success
+Loading PEIM at 0x0005F0D43A0 EntryPoint=0x0005F0D4480 VersionInfoPeim.efi
+
+Boot firmware (version 1.11 built at 02/07/2020  09:21)
+
+Loading PEIM at 0x0005F0D94A0 EntryPoint=0x0005F0D9580 SpiInitPeim.efi
+SpiTpmRead Status: 0x0, detect = 0x81, did_vid = 0x5011B4E
+Loading PEIM at 0x0005F0E0CC0 EntryPoint=0x0005F0E0DA0 Tcg2ConfigPei.efi
+Loading PEIM at 0x0005F0E79C0 EntryPoint=0x0005F0E7AA0 Tcg2Pei.efi
+SyncPcrAllocationsAndPcrMask!
+Loading PEIM at 0x0005F0F7A20 EntryPoint=0x0005F0F7B00 MemoryInit.efi
+Memory Init PEIM Loaded!
+Get Default Setup Configration
+[InitNvramData][162L]NvramSize:0x8C45
+[GetDeviceId][277]:temp:581
+[GetDeviceId][287]ID[0x1860EF]!
+[SpansionWriteProtectOperation][590]:SFC write disable !
+InitMemNvramStructures Start
+InitMemNvramStructures End
+$$$ Initialize Totem I2C
+Read SPD [Skt:0 Port:0 SlaveAddr:0x50]
+[ReadSpd]:[176L] SPD EEPROM Switch Page SpdCurrentPage = 3 
+>>>S0-C0-D0 SPD_KEY_BYTE: DDR4
+>>>S0-C0-D0 SPD_KEY_BYTE2: SODIMM
+>>>S0-C0-D0 SPD_SDRAM_BANKS: 0x86
+>>>S0-C0-D0 SPD_SDRAM_TYPE_DDR4: 0x91
+>>>S0-C0-D0 SPD_MODULE_ORG_DDR4: 0x9
+SPD_MEM_BUS_WID_DDR4: 0x3
+PrimaryBusWidth: 64 bits
+ExtensionBusWidth: 0 bits
+>>>S0-C0-D0 SPD_MIN_TCK_DDR4: 0x5
+>>>S0-C0-D0 SPD_MAX_TCK_DDR4: 0xD
+>>>S0-C0-D0 SPD_FTB_MIN_TCK_DDR4: 0x0
+>>>S0-C0-D0 SPD_MODULE_SN_DDR4: 0x324D17A6
+>>>S0-C0-D0 speed 3200, tCK : 6250 
+Read SPD [Skt:0 Port:0 SlaveAddr:0x52]
+>>>S0-C1-D0 SPD_KEY_BYTE: DDR4
+>>>S0-C1-D0 SPD_KEY_BYTE2: SODIMM
+>>>S0-C1-D0 SPD_SDRAM_BANKS: 0x86
+>>>S0-C1-D0 SPD_SDRAM_TYPE_DDR4: 0x91
+>>>S0-C1-D0 SPD_MODULE_ORG_DDR4: 0x9
+SPD_MEM_BUS_WID_DDR4: 0x3
+PrimaryBusWidth: 64 bits
+ExtensionBusWidth: 0 bits
+>>>S0-C1-D0 SPD_MIN_TCK_DDR4: 0x5
+>>>S0-C1-D0 SPD_MAX_TCK_DDR4: 0xD
+>>>S0-C1-D0 SPD_FTB_MIN_TCK_DDR4: 0x0
+>>>S0-C1-D0 SPD_MODULE_SN_DDR4: 0x324D17A9
+>>>S0-C1-D0 speed 3200, tCK : 6250 
+GetMinTckFromAllDimms Start
+GetMinTckFromAllDimms Done
+GetSupportMaxFreq Start
+[DdrFreqIdx: 19  Tck:6250]
+GetSupportMaxFreq Done
+GetSysSupportMaxFreq Start
+Skt[0] Ch[0] maxPORFreqIdx = 17
+Skt[0] Ch[1] maxPORFreqIdx = 17
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+g_PORFreqTable result(max system ddr frequency):
+pGblData->PllFreqIdx       = 17
+pGblData->DdrFreqIdx       = 17
+pGblData->Tck              = 6818
+pGblData->Freq             = 2933
+---------------------------------------------------------------------
+---------------------------------------------------------------------
+GetSysSupportMaxFreq Done
+The SC DDR Clk Value = 12
+The SC DDR  DdrExmbist Value = 12
+The SC DDR  5338 Value = 3
+-------------- CPU info for Socket 0 TB--------------
+CPU Frequency:  2600MHz
+PLL1 Frequency: 2900MHz
+PLL2 Frequency: 2900MHz
+PLL3 Frequency: 2000MHz
+------------------------------------------------------
+Wafer ID:        10
+Position         X: -4  Y:  25
+CP Test Date:    2019-05-27
+-------------- CPU info for Socket 0 NA--------------
+PLL0 Frequency:   250MHz
+PLL1 Frequency: 2000MHz
+PLL2 Frequency: 1000MHz
+PLL3 Frequency: 1200MHz
+PLL4 Frequency:  800MHz
+------------------------------------------------------
+[DetermineBootMode]WarmBootFast..........Checking
+[DetermineBootMode]DDR_INIT_FINISH_REG isn't set! WarmBootFast cann't be supported!
+[IsDimmStatusChanged]DIMM Status..........Checking
+[DetermineBootMode]ColdBootFast..........Checking
+[DetermineBootMode]MemInitCodeRevision: 100
+[DetermineBootMode]Checks Done! Execute [ColdBootFast] procedures!
+[S0][GetDimmSpdData]
+[S0][ch0][GetSpdDataDDR4]:[937L]
+[S0][ch1][GetSpdDataDDR4]:[937L]
+[Skt:0 Ch:0] PreConfig..........................................Start
+[Skt:0 Ch:0] TestRegister..........................................Start
+[Skt:0 Ch:0] TestRegister..........................................End
+[Skt:0 Ch:0] InitPhyPll............................................Start
+[Skt:0 Ch:0] InitPhyPll............................................End
+[Skt:0 Ch:0] InitDmc...............................................Start
+[Skt:0 Ch:0] InitDmc...............................................End
+[Skt:0 Ch:0] InitHpc...............................................Start
+[Skt:0 Ch:0] InitHpc...............................................End
+[Skt:0 Ch:0] InitPhy...............................................Start
+[Skt:0 Ch:0] InitPhy...............................................End
+[Skt:0 Ch:0] InitDimm..............................................Start
+[Skt:0 Ch:0] InitDimm..............................................END
+[Skt:0 Ch:0] PreConfig..........................................End
+[Skt:0 Ch:0] PrintfPreConfigResult..............................Start
+[Skt:0 Ch:0] PrintfPreConfigResult..............................End
+[Skt:0 Ch:0] Dcc Adjust Recover.....................Start
+[Skt:0 Ch:0] Dcc Adjust Recover.....................End
+[Skt:0 Ch:0] GateLevelingRecover....................Start
+[Skt:0 Ch:0] GateLevelingRecover....................End
+[Skt:0 Ch:0] WriteLevelingCycleRecover..............Start
+[Skt:0 Ch:0] WriteLevelingCycleRecover..............End
+[Skt:0 Ch:0] ReadDataEyeTrainingRecover.............Start
+[Skt:0 Ch:0] ReadDataEyeTrainingRecover.............End
+[Skt:0 Ch:0] WriteDataEyeTrainingRecover............Start
+[Skt:0 Ch:0] WriteDataEyeTrainingRecover............End
+[Skt:0 Ch:0] TxVrefTrainingRecover..................Start
+[Skt:0 Ch:0] TxVrefTrainingRecover..................End
+[Skt:0 Ch:0] CaTrainingRecover......................Start
+[Skt:0 Ch:0] CaTrainingRecover......................End
+[Skt:0 Ch:0] DfeTrainingSolution2Recover...........Start
+[Skt:0 Ch:0] DfeTrainingSolution2Recover...........End
+[Skt:0 Ch:0] ReadDataEyeTrainingRecover............Start
+[Skt:0 Ch:0] ReadDataEyeTrainingRecover............End
+***************************************************
+[Skt:0 Ch:0] DDR Init Finished!
+***************************************************
+ResetAllSlaveCore..........................................Start
+[12884][TarS0][Cl1-0xFF]
+ResetAllSlaveCore..........................................End
+=======================================================================================================================================================================
+| socekt 0                                                                                   |
+=======================================================================================================================================================================
+| Slot |         0         |         1         |         2         |         3         |         4         |         5         |         6         |         7         |
+=======================================================================================================================================================================
+|   0  |    DIMM: Hynix    |    DIMM: Hynix    |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |
+|      |        0000       |        0000       |                   |                   |                   |                   |                   |                   |
+|      |    DDR4 SODIMM    |    DDR4 SODIMM    |                   |                   |                   |                   |                   |                   |
+|      |   32GB(2RX8 2H)   |   32GB(2RX8 2H)   |                   |                   |                   |                   |                   |                   |
+|      |       3200       |       3200       |                   |                   |                   |                   |                   |                   |
+|      |    ww10 2023      |    ww10 2023      |                   |                   |                   |                   |                   |                   |
+|      | HMAA4GS6AJR8N-NH    | HMAA4GS6AJR8N-NH    |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |     DIMM 030      |     DIMM 010      |     DIMM 020      |     DIMM 000      |     DIMM 030      |     DIMM 070      |     DIMM 010      |     DIMM 050      |
+-----------------------------------------------
+|   1  |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |      NO DIMM      |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |                   |                   |                   |                   |                   |                   |                   |                   |
+|      |     DIMM 031      |     DIMM 011      |     DIMM 021      |     DIMM 001      |     DIMM 031      |     DIMM 071      |     DIMM 011      |     DIMM 051      |
+-----------------------------------------------
+Build Hob base=2080000000 size=F80000000
+[InitializeMemory]:[307L]GBL_INTERFACE Size:0xA3E0
+Start to enable MMU...
+[MemoryPeim][220] enable MMU
+Loading PEIM at 0x0003FBE3160 EntryPoint=0x0003FBE3240 PeiCore.efi
+Loading PEIM at 0x0003FBD2160 EntryPoint=0x0003FBD2240 Tcg2Pei.efi
+Loading PEIM at 0x0003FBCC160 EntryPoint=0x0003FBCC240 CpuPei.efi
+Loading PEIM at 0x0003FBC6160 EntryPoint=0x0003FBC6240 StatusCodePei.efi
+Loading PEIM at 0x0003FBBB160 EntryPoint=0x0003FBBB240 DxeIpl.efi
+Loading PEIM at 0x0003EE73160 EntryPoint=0x0003EE73240 HwGpioInitPei.efi
+Loading PEIM at 0x0003EE22000 EntryPoint=0x0003EE22800 DxeCore.efi
+Loading DXE CORE at 0x0003EE22000 EntryPoint=0x0003EE22800
+HOBLIST address in DXE = 0x3EBF8018
+Memory Allocation 0x00000004 0x3FBFF000 - 0x3FBFFFFF
+Memory Allocation 0x00000004 0x3FBFE000 - 0x3FBFEFFF
+Memory Allocation 0x00000004 0x3FBFD000 - 0x3FBFDFFF
+Memory Allocation 0x00000004 0x3FBFC000 - 0x3FBFCFFF
+Memory Allocation 0x00000004 0x3FBFB000 - 0x3FBFBFFF
+Memory Allocation 0x00000004 0x3FBFA000 - 0x3FBFAFFF
+Memory Allocation 0x00000004 0x3FBF9000 - 0x3FBF9FFF
+Memory Allocation 0x00000004 0x3FBF8000 - 0x3FBF8FFF
+Memory Allocation 0x00000004 0x3FBF7000 - 0x3FBF7FFF
+Memory Allocation 0x00000004 0x3EE02000 - 0x3EE21FFF
+Memory Allocation 0x00000003 0x3FBE3000 - 0x3FBF6FFF
+Memory Allocation 0x00000003 0x3FBD2000 - 0x3FBE2FFF
+Memory Allocation 0x00000004 0x3FBD1000 - 0x3FBD1FFF
+Memory Allocation 0x00000003 0x3FBCC000 - 0x3FBD0FFF
+Memory Allocation 0x00000003 0x3FBC6000 - 0x3FBCBFFF
+Memory Allocation 0x00000003 0x3FBBB000 - 0x3FBC5FFF
+Memory Allocation 0x00000004 0x3FBAB000 - 0x3FBBAFFF
+Memory Allocation 0x00000004 0x3EE7D000 - 0x3FBAAFFF
+Memory Allocation 0x00000004 0x3EE7C000 - 0x3EE7CFFF
+Memory Allocation 0x00000003 0x3EE73000 - 0x3EE7BFFF
+Memory Allocation 0x00000003 0x3EE22000 - 0x3EE72FFF
+Memory Allocation 0x00000003 0x3EE22000 - 0x3EE72FFF
+Memory Allocation 0x00000004 0x3EE02000 - 0x3EE21FFF
+Memory Allocation 0x00000004 0x2FC00000 - 0x2FC1FFFF
+FV Hob            0x5F0A0000 - 0x5F36FFFF
+FV Hob            0x3EE7D080 - 0x3FBAA4FF
+FV2 Hob           0x3EE7D080 - 0x3FBAA4FF
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+FV3 Hob           0x3EE7D080 - 0x3FBAA4FF - 0x0 - 0x1
+                  00000000-0000-0000-0000-000000000000 - 9E21FD93-9C72-4C15-8C4B-E77F1DB2D792
+Loading driver at 0x0003ED95000 EntryPoint=0x0003ED95288 PcdDxe.efi
+Loading driver at 0x00039D80000 EntryPoint=0x00039D90048 RuntimeDxe.efi
+Loading driver at 0x0003ED12000 EntryPoint=0x0003ED12288 SecurityStubDxe.efi
+Loading driver at 0x0003ED08000 EntryPoint=0x0003ED08288 OemNicConfigPangea.efi
+Loading driver at 0x00039CE0000 EntryPoint=0x00039CF0048 VariableRuntimeDxe.efi
+Loading driver at 0x00039B80000 EntryPoint=0x00039B90048 ResetSystemRuntimeDxe.efi
+Loading driver at 0x0003ED02000 EntryPoint=0x0003ED02288 MetronomeDxe.efi
+Loading driver at 0x0003ECDF000 EntryPoint=0x0003ECDF288 HiiDatabase.efi
+Loading driver at 0x0003ECD9000 EntryPoint=0x0003ECD9288 SerialDxe.efi
+Loading driver at 0x0003ECD1000 EntryPoint=0x0003ECD1288 ArmGicDxe.efi
+Loading driver at 0x00039AE0000 EntryPoint=0x00039AF0048 StatusCodeRuntimeDxe.efi
+Loading driver at 0x0003ECC8000 EntryPoint=0x0003ECC8288 SmbiosDxe.efi
+Loading driver at 0x0003ECC2000 EntryPoint=0x0003ECC2288 RebootMemoryInitDxe.efi
+Remove Reboot MemorySpace: Access Denied
+Add Reboot MemorySpace failed: Access Denied
+allocation Reboot Memory region: 50000000 
+Loading driver at 0x0003ECB6000 EntryPoint=0x0003ECB6288 AcpiTableDxe.efi
+Loading driver at 0x0003ECAD000 EntryPoint=0x0003ECAD288 CppcInitDxe.efi
+Loading driver at 0x0003ECA7000 EntryPoint=0x0003ECA7288 PowerDownClusterDxe.efi
+Pangu: Power down skt0 cluster 6/7.
+Loading driver at 0x0003ECA0000 EntryPoint=0x0003ECA0288 DpcDxe.efi
+Loading driver at 0x0003EC9A000 EntryPoint=0x0003EC9A288 ArmPciCpuIo2Dxe.efi
+Loading driver at 0x0003EC93000 EntryPoint=0x0003EC93288 UsbCfgDxe.efi
+Loading driver at 0x0003EC83000 EntryPoint=0x0003EC83288 DevicePathDxe.efi
+Loading driver at 0x0003EC7D000 EntryPoint=0x0003EC7D288 NullMemoryTestDxe.efi
+Loading driver at 0x0003EC74000 EntryPoint=0x0003EC74288 AcRecovery.efi
+Loading driver at 0x0003EC33000 EntryPoint=0x0003EC33288 IoInitDxe.efi
+M7 CONFIG Start.
+Macro 3 Download Firmware Success!!
+service slice calibration success!
+clock slice calibration success!
+h30 serdes cs init ok!
+h30_serdes_ds_init ok!
+Macro 3 Download Firmware Success!!
+[pcie_core_global_reset]:[1360L]: Unsupported
+[pcie_core_global_reset]:[1360L]: Unsupported
+Macro 4 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+Macro 9 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+Macro 5 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+Macro 6 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+Macro 7 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+Macro 8 Download Firmware Success!!
+h16 serdes cs init ok!
+[h16_serdes_ds_init] h16_serdes_ds_init ok!
+
+PCIe Init Start:
+all_pwrseq_done err!
+all_pwrseq_done err!
+all_pwrseq_done err!
+all_pwrseq_done err!
+
+PCIe Init Done...
+Loading driver at 0x0003EC27000 EntryPoint=0x0003EC27848 ArmCpuDxe.efi
+Loading driver at 0x00039950000 EntryPoint=0x00039960048 SFCDriver.efi
+Loading driver at 0x000398B0000 EntryPoint=0x000398C0048 HwFlashHeadDxe.efi
+Loading driver at 0x0003EC1D000 EntryPoint=0x0003EC1D288 FaultTolerantWriteDxe.efi
+Loading driver at 0x0003EC17000 EntryPoint=0x0003EC17288 ArmTimerDxe.efi
+Loading driver at 0x00039836000 EntryPoint=0x00039836288 HisiBdsCustomAction.efi
+Update NV variable before EFI_VARIABLE_WRITE_ARCH_PROTOCOL ready - 00000002
+Loading driver at 0x0003981F000 EntryPoint=0x0003981F288 Tcg2Dxe.efi
+Update NV variable before EFI_VARIABLE_WRITE_ARCH_PROTOCOL ready - 00000002
+Update NV variable before EFI_VARIABLE_WRITE_ARCH_PROTOCOL ready - 00000002
+Loading driver at 0x000399B3000 EntryPoint=0x000399B3288 SmbiosMiscDxe.efi
+Loading driver at 0x00039812000 EntryPoint=0x00039812288 ProcessorSubClass.efi
+Get Fan Fault Source [0] !
+Loading driver at 0x0003EC10000 EntryPoint=0x0003EC10288 UpdateSmbiosType13.efi
+Loading driver at 0x00039DD3000 EntryPoint=0x00039DD3288 MemorySubClass.efi
+Loading driver at 0x000397F8000 EntryPoint=0x000397F8288 AcpiPptt.efi
+Loading driver at 0x000397E7000 EntryPoint=0x000397E7288 tftpDynamicCommand.efi
+Loading driver at 0x00039787000 EntryPoint=0x00039787288 BdsDxe.efi
+Update NV variable before EFI_VARIABLE_WRITE_ARCH_PROTOCOL ready - 00000002
+Update NV variable before EFI_VARIABLE_WRITE_ARCH_PROTOCOL ready - 00000002
+
+ BootHwUiInitializeLibStrings, 
+Loading driver at 0x00039730000 EntryPoint=0x00039740048 FlashFvbDxe.efi
+Loading driver at 0x00039781000 EntryPoint=0x00039781288 WatchdogTimer.efi
+Loading driver at 0x000396DA000 EntryPoint=0x000396DA288 SaveMemoryConfigDxe.efi
+Loading driver at 0x000396CE000 EntryPoint=0x000396CE288 UpdateSmbiosType1.efi
+[/home/huawei/CI_Pangu/BIOS/HwPkg/UEFI/Common/Library/HWECLib/HWECLibCommon/ITE/hw_ec_ite83201.c(186)-HwEcCheck] errFlag not zero. Device Error
+Loading driver at 0x000396C6000 EntryPoint=0x000396C6288 UpdateSmbiosType2.efi
+Loading driver at 0x000396BE000 EntryPoint=0x000396BE288 UpdateSmbiosType3.efi
+Loading driver at 0x000396B6000 EntryPoint=0x000396B6288 UpdateSmbiosType11.efi
+Loading driver at 0x000396A4000 EntryPoint=0x000396A4288 PciHostBridgeDxe.efi
+Loading driver at 0x0003965B000 EntryPoint=0x0003965B288 UpdateFirmware.efi
+Loading driver at 0x00039600000 EntryPoint=0x00039610048 CapsuleRuntimeDxe.efi
+Loading driver at 0x00039560000 EntryPoint=0x00039570048 MonotonicCounterRuntimeDxe.efi
+Loading driver at 0x000394C0000 EntryPoint=0x000394D0048 RealTimeClock.efi
+Loading driver at 0x00039652000 EntryPoint=0x00039652288 ConsolePrefDxe.efi
+Loading driver at 0x0003945C000 EntryPoint=0x0003945C288 Tcg2ConfigDxe.efi
+Loading driver at 0x00039451000 EntryPoint=0x00039451288 AcpiPlatform.efi
+Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Set Tpm Present Status START!Loading driver at 0x000393B9000 EntryPoint=0x000393B9288 PciPlatform.efi
+Loading driver at 0x000393B1000 EntryPoint=0x000393B1288 EsrtDxe.efi
+Loading driver at 0x000393A7000 EntryPoint=0x000393A7288 OSLoadDefault.efi
+Loading driver at 0x0003939E000 EntryPoint=0x0003939E288 HwMfgModeConfigDriver.efi
+NOT MFG  in 
+Loading driver at 0x00039361000 EntryPoint=0x00039361288 SetupBrowser.efi
+Loading driver at 0x00039357000 EntryPoint=0x00039357288 JmVideoDxe.efi
+Loading driver at 0x000392E9000 EntryPoint=0x000392E9288 SecureBootConfigDxe.efi
+Loading driver at 0x000392E0000 EntryPoint=0x000392E0288 ConPlatformDxe.efi
+Loading driver at 0x000392D3000 EntryPoint=0x000392D3288 ConSplitterDxe.efi
+Loading driver at 0x000392C8000 EntryPoint=0x000392C8288 GraphicsConsoleDxe.efi
+Loading driver at 0x000392BB000 EntryPoint=0x000392BB288 TerminalDxe.efi
+Loading driver at 0x000392B4000 EntryPoint=0x000392B4288 ramdisk.efi
+Loading driver at 0x000312AA000 EntryPoint=0x000312AA288 DiskIoDxe.efi
+Loading driver at 0x0003129F000 EntryPoint=0x0003129F288 PartitionDxe.efi
+Loading driver at 0x00031290000 EntryPoint=0x00031290288 Fat.efi
+Loading driver at 0x0003128A000 EntryPoint=0x0003128A288 EnglishDxe.efi
+Loading driver at 0x00031276000 EntryPoint=0x00031276288 SnpPV600Dxe.efi
+Loading driver at 0x0003126A000 EntryPoint=0x0003126A288 SnpDxe.efi
+Loading driver at 0x0003125E000 EntryPoint=0x0003125E288 ArpDxe.efi
+Loading driver at 0x0003124D000 EntryPoint=0x0003124D288 Dhcp4Dxe.efi
+Loading driver at 0x00031231000 EntryPoint=0x00031231288 Ip4Dxe.efi
+Loading driver at 0x0003121F000 EntryPoint=0x0003121F288 MnpDxe.efi
+Loading driver at 0x00031210000 EntryPoint=0x00031210288 Mtftp4Dxe.efi
+Loading driver at 0x00031201000 EntryPoint=0x00031201288 Udp4Dxe.efi
+ConvertPages: failed to find range 180000000 - 180023FFF
+Loading driver at 0x000311DD000 EntryPoint=0x000311DF008
+Loading driver at 0x000311DD000 EntryPoint=0x000311DF008 
+Loading driver at 0x000311B8000 EntryPoint=0x000311B8288 Ip6Dxe.efi
+Loading driver at 0x0003119D000 EntryPoint=0x0003119D288 TcpDxe.efi
+Loading driver at 0x0003118E000 EntryPoint=0x0003118E288 Udp6Dxe.efi
+Loading driver at 0x0003117D000 EntryPoint=0x0003117D288 Dhcp6Dxe.efi
+Loading driver at 0x0003116D000 EntryPoint=0x0003116D288 Mtftp6Dxe.efi
+Loading driver at 0x00031156000 EntryPoint=0x00031156288 UefiPxeBcDxe.efi
+Loading driver at 0x00031130000 EntryPoint=0x00031130288 IScsiDxe.efi
+Loading driver at 0x0003112A000 EntryPoint=0x0003112A288 UpdateFdtDxe.efi
+Loading driver at 0x0003110F000 EntryPoint=0x0003110F288 PciBusDxe.efi
+Loading driver at 0x00031105000 EntryPoint=0x00031105288 Sm750Dxe.efi
+Loading driver at 0x000310E5000 EntryPoint=0x000310E52B0 AmdGop.efi
+Loading driver at 0x000310E0000 EntryPoint=0x000310E027C Ext2.efi
+Loading driver at 0x000310D5000 EntryPoint=0x000310D5288 GmiGraphicsOutput.efi
+Loading driver at 0x000310C5000 EntryPoint=0x000310C5288 NvmExpressDxe.efi
+Loading driver at 0x000310BD000 EntryPoint=0x000310BD288 SataController.efi
+Loading driver at 0x000310AC000 EntryPoint=0x000310AC288 AtaAtapiPassThruDxe.efi
+Loading driver at 0x000310A0000 EntryPoint=0x000310A0288 AtaBusDxe.efi
+Loading driver at 0x00031097000 EntryPoint=0x00031097288 ScsiBus.efi
+Loading driver at 0x00031088000 EntryPoint=0x00031088288 ScsiDisk.efi
+Loading driver at 0x00031079000 EntryPoint=0x00031079288 DriverHealthManagerDxe.efi
+Loading driver at 0x00031044000 EntryPoint=0x00031044288 SysPassword.efi
+Loading driver at 0x00031022000 EntryPoint=0x00031022288 DisplayEngine.efi
+Loading driver at 0x00031015000 EntryPoint=0x00031015288 UnicodeFontDxe.efi
+Loading driver at 0x0003100F000 EntryPoint=0x0003100F288 ChineseDxe.efi
+Loading driver at 0x00030F9B000 EntryPoint=0x00030F9B288 PlatformSetupDxe.efi
+Loading driver at 0x00030F95000 EntryPoint=0x00030F95288 VariableOpAfterUpdateFw.efi
+[VariableOpAfterUpdateFwEntryPoint]:[37L] No OEMBackupConfig!
+Error: Image at 00030F95000 start failed: Not Found
+Driver 96ECEA61-C364-4598-D4B3-037E9AD54CE4 was discovered but not loaded!!
+Driver C3C83A3F-1C07-4D18-B6BF-1EFD64F5CA88 was discovered but not loaded!!
+Driver BDFE430E-8F2A-4DB0-9991-6F856594777E was discovered but not loaded!!
+Driver B7F50E91-A759-412C-ADE4-DCD03E7F7C28 was discovered but not loaded!!
+Driver 240612B7-A063-11D4-9A3A-0090273FC14D was discovered but not loaded!!
+Driver 2D2E62CF-9ECF-43B7-8219-94E7FC713DFE was discovered but not loaded!!
+Driver 2D2E62AA-9ECF-43B7-8219-94E7FC713DFE was discovered but not loaded!!
+Driver 9FB4B4A7-42C0-4BCD-8540-9BCC6711F83E was discovered but not loaded!!
+Driver 7AE6F104-66DF-48EF-B5A3-5050BF4908F0 was discovered but not loaded!!
+Driver 5F5439B1-0527-4FFC-9BE3-A67F95A91CED was discovered but not loaded!!
+Driver 7FCDA10D-F216-4BAD-9D5C-FBF782A305FD was discovered but not loaded!!
+Driver A10C228F-8BBA-4DD9-AA6A-AEF9AE11D0CD was discovered but not loaded!!
+Driver E0829681-E9FA-4117-A8D7-84EFADFF863D was discovered but not loaded!!
+Driver 9A342AA0-A089-4B40-80D0-FC5FBA581F6A was discovered but not loaded!!
+Driver A047B50A-CB25-40B0-A27E-781FBD88E10E was discovered but not loaded!!
+Driver E3745C83-41B6-4891-B0EC-CDF2476A2F54 was discovered but not loaded!!
+Driver FC3DA638-ACF3-4351-8721-73FB37D4B35F was discovered but not loaded!!
+Driver E29977F9-20A4-4551-B0EC-CDF2476A2D76 was discovered but not loaded!!
+InitializeLang, PlatformLang LanguageValue :zh-Hans.
+Find VGA Device!
+Disable Onboard VGA 
+BUS = 1,DEVICE = 0,FUN = 0,VendorID = 1002,DeviceID= 6611
+Find VGA Device!
+Disable Onboard VGA 
+BUS = 1,DEVICE = 0,FUN = 0,VendorID = 1002,DeviceID= 6611
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC9DF98
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC9DF98
+ERROR: C40000002:V01040006 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC9DF98
+Loading driver at 0x00030F95000 EntryPoint=0x00030F95288 HwSetSsidSvidDxe.efi
+Loading driver at 0x00030F61000 EntryPoint=0x00030F61288 EhciDxe.efi
+Loading driver at 0x00030F4D000 EntryPoint=0x00030F4D288 XhciDxe.efi
+Loading driver at 0x00030F3D000 EntryPoint=0x00030F3D288 UsbBusDxe.efi
+Loading driver at 0x00030F31000 EntryPoint=0x00030F31288 UsbKbDxe.efi
+Loading driver at 0x00030F28000 EntryPoint=0x00030F28288 UsbMouseDxe.efi
+Loading driver at 0x00030F1D000 EntryPoint=0x00030F1D288 UsbMassStorageDxe.efi
+Loading driver at 0x00030F16000 EntryPoint=0x00030F16288 AddSmbiosType9.efi
+Loading driver at 0x00030F0E000 EntryPoint=0x00030F0E288 PowerSavingConfig.efi
+ PowerSavingConfigEntry start
+Create event for close ClockGating operation success.
+Loading driver at 0x00030F08000 EntryPoint=0x00030F08288 AddSmbiosType127.efi
+Loading driver at 0x00030F02000 EntryPoint=0x00030F02288 PcieSwitchUsb.efi
+Loading driver at 0x00030EFA000 EntryPoint=0x00030EFA288 SetupMouse.efi
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98918
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98918
+ERROR: C40000002:V01040006 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98918
+huawei BIOSdebug UsbEnumeratePort: port 0 state - 803, change - 01 on 3DC96A98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+huawei BIOSdebug UsbEnumeratePort: port 2 state - 01, change - 01 on 3DC96A98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+XHCI: Don't support multi-TT feature for Hub now. (force to disable MTT)
+huawei BIOSdebug UsbEnumeratePort: port 3 state - 01, change - 01 on 3DC96A98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+huawei BIOSdebug UsbEnumeratePort: port 0 state - 101, change - 01 on 3DC40C98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+huawei BIOSdebug UsbEnumeratePort: port 0 state - 01, change - 01 on 3DC38598
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+XHCI: Don't support multi-TT feature for Hub now. (force to disable MTT)
+huawei BIOSdebug UsbEnumeratePort: port 1 state - 803, change - 11 on 3DC38598
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC0BE18
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC0BE18
+ERROR: C40000002:V01040006 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC0BE18
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98698
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98698
+ERROR: C40000002:V01040006 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DC98698
+huawei BIOSdebug UsbEnumeratePort: port 2 state - 201, change - 01 on 3DC0EB98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+huawei BIOSdebug UsbEnumeratePort: port 3 state - 201, change - 01 on 3DC0EB98
+Huawei BIOSdebug UsbEnumeratePort: Device Connect/Disconnect Normally
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DBF0F98
+ERROR: C40000002:V01040008 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DBF0F98
+ERROR: C40000002:V01040006 I0 9E863906-A40F-4875-977F-5B93FF237FC6 3DBF0F98
+[IsInitEth] [488L] Port:0 disable
+[SnpPV600InitializeGlobalData] [1084L] Port:0 disable
+SataControllerStart error. return status = Already started
+Loading driver at 0x00030EEA000 EntryPoint=0x00030EEA288 CauseDriver.efi
+[/home/huawei/CI_Pangu/BIOS/HwPkg/UEFI/Common/Library/HWECLib/HWECLibCommon/ITE/hw_ec_ite83201.c(186)-HwEcCheck] errFlag not zero. Device Error
+Dfx HwCreateBiosDfxLog end status Success
+Loading driver at 0x00030EDA000 EntryPoint=0x00030EDA288 HwDfxWarmbootCreateLog.efi
+Dfx HwGetDfxWarmBootStatus warmbootFlag = 255
+Dfx warmboot flag is not to be set end Unsupported
+Error: Image at 00030EDA000 start failed: Unsupported
+Loading driver at 0x00030EE1000 EntryPoint=0x00030EE1288 HwDfxMaintainDxe.efi
+Loading driver at 0x00030E90000 EntryPoint=0x00030EA0048 HwDfxCreateLog.efi
